@@ -1,0 +1,7 @@
+free Model Used: nvidia/nemotron-nano-12b-v2-vl:free
+free Model Used: nvidia/nemotron-nano-9b-v2:free
+free Model Used: nvidia/nemotron-3-nano-30b-a3b:free
+free Model Used: stepfun/step-3.5-flash:free
+free Model Used: liquid/lfm-2.5-1.2b-instruct-20260120:free
+free Model Used: stepfun/step-3.5-flash:free
+free vision model: google/gemma-3-27b-it:free
