@@ -15,10 +15,5 @@ venv.bak/
 .env.local
 .env.*.local
 
-# Project specific
-openrouter_model_test_runs.csv
-openrouter_model_aggregate.csv
-model_aggregate.html
-
 # VS Code
 .vscode/

@@ -1,0 +1,31 @@
+timestamp,requested_router_or_model,actual_model_used,iteration,success,status_code,latency_sec,response_len_chars,similarity_to_prev_response,error_message
+2026-03-09T18:56:09.453293Z,openrouter/free,z-ai/glm-4.5-air:free,1,0,ERR,112.2591,0,0.0,object of type 'NoneType' has no len()
+2026-03-09T18:58:02.716726Z,openrouter/free,nvidia/nemotron-nano-9b-v2:free,2,0,ERR,45.9753,0,0.0,object of type 'NoneType' has no len()
+2026-03-09T18:58:49.696320Z,openrouter/free,arcee-ai/trinity-large-preview:free,3,1,200,116.3133,3524,0.0,
+2026-03-09T19:00:47.013284Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,3,1,200,108.5865,3733,0.0,
+2026-03-09T19:02:36.610656Z,openrouter/free,stepfun/step-3.5-flash:free,4,0,ERR,24.1074,0,0.0,object of type 'NoneType' has no len()
+2026-03-09T19:03:01.722046Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,4,1,200,135.1538,3655,0.1429,
+2026-03-09T19:05:17.897335Z,openrouter/free,google/gemma-3n-e4b-it:free,5,1,200,14.5027,3071,0.0,
+2026-03-09T19:05:33.407429Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,5,1,200,106.6396,3704,0.1536,
+2026-03-09T19:07:21.065443Z,google/gemma-3n-e4b-it:free,google/gemma-3n-e4b-it:free,5,1,200,13.7342,2998,0.0,
+2026-03-09T19:07:35.802563Z,openrouter/free,nvidia/nemotron-nano-12b-v2-vl:free,6,0,ERR,24.5745,0,0.0,object of type 'NoneType' has no len()
+2026-03-09T19:08:01.380093Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,6,1,200,76.5345,3607,0.1606,
+2026-03-09T19:09:18.956413Z,google/gemma-3n-e4b-it:free,google/gemma-3n-e4b-it:free,6,1,200,14.6145,3081,0.6281,
+2026-03-09T19:09:34.584869Z,openrouter/free,google/gemma-3-4b-it:free,7,1,200,15.4985,3065,0.0,
+2026-03-09T19:09:51.086468Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,7,1,200,99.227,3642,0.2155,
+2026-03-09T19:11:31.327113Z,google/gemma-3n-e4b-it:free,google/gemma-3n-e4b-it:free,7,1,200,13.6905,3115,0.7063,
+2026-03-09T19:11:46.077307Z,google/gemma-3-4b-it:free,google/gemma-3-4b-it:free,7,1,200,13.6909,3010,0.0,
+2026-03-09T19:12:00.771439Z,openrouter/free,arcee-ai/trinity-mini-20251201:free,8,0,ERR,21.3843,0,0.0,object of type 'NoneType' has no len()
+2026-03-09T19:12:23.162394Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,8,1,200,84.5188,3682,0.2987,
+2026-03-09T19:13:48.697673Z,google/gemma-3n-e4b-it:free,google/gemma-3n-e4b-it:free,8,1,200,16.5107,3036,0.7625,
+2026-03-09T19:14:06.214960Z,google/gemma-3-4b-it:free,google/gemma-3-4b-it:free,8,1,200,13.6878,2951,0.5519,
+2026-03-09T19:14:20.912200Z,openrouter/free,nvidia/nemotron-3-nano-30b-a3b:free,9,1,200,6.116,1161,0.0,
+2026-03-09T19:14:28.032019Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,9,1,200,55.4354,3846,0.2598,
+2026-03-09T19:15:24.531056Z,google/gemma-3n-e4b-it:free,google/gemma-3n-e4b-it:free,9,0,429,,0,0.0,"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3n-e4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3Aiacnije7G4WzkbwNdU9InKEop'}"
+2026-03-09T19:15:33.911443Z,google/gemma-3-4b-it:free,google/gemma-3-4b-it:free,9,0,429,,0,0.0,"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'google/gemma-3-4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Google AI Studio', 'is_byok': False}}, 'user_id': 'user_3Aiacnije7G4WzkbwNdU9InKEop'}"
+2026-03-09T19:15:42.872679Z,nvidia/nemotron-3-nano-30b-a3b:free,nvidia/nemotron-3-nano-30b-a3b:free,9,1,200,6.2438,1124,0.0,
+2026-03-09T19:15:50.123146Z,openrouter/free,liquid/lfm-2.5-1.2b-thinking-20260120:free,10,0,ERR,3.993,0,0.0,object of type 'NoneType' has no len()
+2026-03-09T19:15:55.154997Z,arcee-ai/trinity-large-preview:free,arcee-ai/trinity-large-preview:free,10,1,200,84.2517,3542,0.5336,
+2026-03-09T19:17:20.421290Z,google/gemma-3n-e4b-it:free,google/gemma-3n-e4b-it:free,10,1,200,14.5891,3036,0.0,
+2026-03-09T19:17:36.012365Z,google/gemma-3-4b-it:free,google/gemma-3-4b-it:free,10,1,200,15.919,3010,0.0,
+2026-03-09T19:17:52.934208Z,nvidia/nemotron-3-nano-30b-a3b:free,nvidia/nemotron-3-nano-30b-a3b:free,10,1,200,5.482,394,0.2609,
